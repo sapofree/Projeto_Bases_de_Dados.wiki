@@ -1,1 +1,1 @@
-Welcome to the Projeto_Bases_de_Dados wiki!
+Esta wiki contém o progresso do desenvolvimento do projeto ”Sistema de Recolha e Armazenamento Remoto de Informação Sensorial de um Processo Industrial usando Bases de Dados Múltiplas”.
